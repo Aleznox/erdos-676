@@ -1,0 +1,14 @@
+mode=prime N=10000000000 segment=3333333 u_count=9592
+checkpoint X=10000000000 exceptions=495732129
+RESULT mode=prime N=10000000000 exceptions=495732129 largest=9999998467 hash=84c0ecbdccf65d7d
+
+real	0m22.153s
+user	0m32.601s
+sys	0m0.101s
+mode=all N=10000000000 segment=3333333 u_count=100000
+checkpoint X=10000000000 exceptions=2557252
+RESULT mode=all N=10000000000 exceptions=2557252 largest=9999978686 hash=dee7d41d76ca84ea
+
+real	0m26.289s
+user	0m38.062s
+sys	0m0.143s
